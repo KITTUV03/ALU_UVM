@@ -1,0 +1,1538 @@
+$date
+	Sun Aug  9 11:31:50 2026
+$end
+$version
+	QuestaSim Version 10.6c
+$end
+$timescale
+	1ns
+$end
+
+$scope module uvm_root $end
+$upscope $end
+
+$scope module alu_top $end
+$var reg 1 ! CLK $end
+$var reg 1 " RST $end
+
+$scope task apply_reset $end
+$upscope $end
+
+$scope module dut $end
+$var parameter 32 # DW $end
+$var parameter 32 $ CW $end
+$var wire 1 % OPA [7] $end
+$var wire 1 & OPA [6] $end
+$var wire 1 ' OPA [5] $end
+$var wire 1 ( OPA [4] $end
+$var wire 1 ) OPA [3] $end
+$var wire 1 * OPA [2] $end
+$var wire 1 + OPA [1] $end
+$var wire 1 , OPA [0] $end
+$var wire 1 - OPB [7] $end
+$var wire 1 . OPB [6] $end
+$var wire 1 / OPB [5] $end
+$var wire 1 0 OPB [4] $end
+$var wire 1 1 OPB [3] $end
+$var wire 1 2 OPB [2] $end
+$var wire 1 3 OPB [1] $end
+$var wire 1 4 OPB [0] $end
+$var wire 1 5 CLK $end
+$var wire 1 6 RST $end
+$var wire 1 7 CE $end
+$var wire 1 8 MODE $end
+$var wire 1 9 CIN $end
+$var wire 1 : CMD [3] $end
+$var wire 1 ; CMD [2] $end
+$var wire 1 < CMD [1] $end
+$var wire 1 = CMD [0] $end
+$var wire 1 > INP_VALID [1] $end
+$var wire 1 ? INP_VALID [0] $end
+$var reg 16 @ RES [15:0] $end
+$var reg 1 A COUT $end
+$var reg 1 B OFLOW $end
+$var reg 1 C G $end
+$var reg 1 D E $end
+$var reg 1 E L $end
+$var reg 1 F ERR $end
+$var reg 8 G OPA_1 [7:0] $end
+$var reg 8 H OPB_1 [7:0] $end
+$var reg 8 I oprd1 [7:0] $end
+$var reg 8 J oprd2 [7:0] $end
+$var reg 4 K CMD_tmp [3:0] $end
+$var reg 8 L AU_out_tmp1 [7:0] $end
+$var reg 8 M AU_out_tmp2 [7:0] $end
+$var reg 5 N wait_counter [4:0] $end
+$var reg 1 O oprd1_valid $end
+$var reg 1 P oprd2_valid $end
+$upscope $end
+$upscope $end
+
+$scope begin uvm_pkg $end
+$var parameter 32 Q UVM_HDL_MAX_WIDTH $end
+$var parameter 32 R UVM_STREAMBITS $end
+$var parameter 32 S UVM_RADIX $end
+$var parameter 32 T UVM_MACRO_NUMFLAGS $end
+$var parameter 32 U UVM_DEFAULT $end
+$var parameter 32 V UVM_ALL_ON $end
+$var parameter 32 W UVM_FLAGS_ON $end
+$var parameter 32 X UVM_FLAGS_OFF $end
+$var parameter 32 Y UVM_COPY $end
+$var parameter 32 Z UVM_NOCOPY $end
+$var parameter 32 [ UVM_COMPARE $end
+$var parameter 32 \ UVM_NOCOMPARE $end
+$var parameter 32 ] UVM_PRINT $end
+$var parameter 32 ^ UVM_NOPRINT $end
+$var parameter 32 _ UVM_RECORD $end
+$var parameter 32 ` UVM_NORECORD $end
+$var parameter 32 a UVM_PACK $end
+$var parameter 32 b UVM_NOPACK $end
+$var parameter 32 c UVM_PHYSICAL $end
+$var parameter 32 d UVM_ABSTRACT $end
+$var parameter 32 e UVM_READONLY $end
+$var parameter 32 f UVM_NODEFPRINT $end
+$var parameter 32 g UVM_MACRO_EXTRAS $end
+$var parameter 32 h UVM_FLAGS $end
+$var parameter 32 i UVM_UNPACK $end
+$var parameter 32 j UVM_CHECK_FIELDS $end
+$var parameter 32 k UVM_END_DATA_EXTRA $end
+$var parameter 32 l UVM_START_FUNCS $end
+$var parameter 32 m UVM_SET $end
+$var parameter 32 n UVM_SETINT $end
+$var parameter 32 o UVM_SETOBJ $end
+$var parameter 32 p UVM_SETSTR $end
+$var parameter 32 q UVM_END_FUNCS $end
+$var parameter 32 r UVM_STR_CRC_POLYNOMIAL $end
+$var parameter 32 s UVM_STDOUT $end
+$var parameter 32 t UVM_LINE_WIDTH $end
+$var parameter 32 u UVM_NUM_LINES $end
+$var parameter 32 v UVM_SMALL_STRING $end
+$var parameter 32 w UVM_LARGE_STRING $end
+$var reg 1 x uvm_start_uvm_declarations $end
+$var integer 32 y uvm_global_random_seed $end
+$var integer 32 z UVM_UNBOUNDED_CONNECTIONS $end
+
+$scope function uvm_hdl_check_path $end
+$var integer 32 { uvm_hdl_check_path $end
+$upscope $end
+
+$scope function uvm_hdl_deposit $end
+$var integer 32 | uvm_hdl_deposit $end
+$var reg 1024 } value [1023:0] $end
+$upscope $end
+
+$scope function uvm_hdl_force $end
+$var integer 32 ~ uvm_hdl_force $end
+$var reg 1024 !! value [1023:0] $end
+$upscope $end
+
+$scope task uvm_hdl_force_time $end
+$var reg 1024 "! value [1023:0] $end
+$var time 64 #! force_time $end
+$upscope $end
+
+$scope function uvm_hdl_release_and_read $end
+$var integer 32 $! uvm_hdl_release_and_read $end
+$var reg 1024 %! value [1023:0] $end
+$upscope $end
+
+$scope function uvm_hdl_release $end
+$var integer 32 &! uvm_hdl_release $end
+$upscope $end
+
+$scope function uvm_hdl_read $end
+$var integer 32 '! uvm_hdl_read $end
+$var reg 1024 (! value [1023:0] $end
+$upscope $end
+
+$scope function uvm_dpi_get_next_arg_c $end
+$upscope $end
+
+$scope function uvm_dpi_get_tool_name_c $end
+$upscope $end
+
+$scope function uvm_dpi_get_tool_version_c $end
+$upscope $end
+
+$scope function uvm_dpi_get_next_arg $end
+$upscope $end
+
+$scope function uvm_dpi_get_tool_name $end
+$upscope $end
+
+$scope function uvm_dpi_get_tool_version $end
+$upscope $end
+
+$scope function uvm_dpi_regcomp $end
+$upscope $end
+
+$scope function uvm_dpi_regexec $end
+$var integer 32 )! uvm_dpi_regexec $end
+$upscope $end
+
+$scope function uvm_dpi_regfree $end
+$upscope $end
+
+$scope function uvm_re_match $end
+$var integer 32 *! uvm_re_match $end
+$upscope $end
+
+$scope function uvm_dump_re_cache $end
+$upscope $end
+
+$scope function uvm_glob_to_re $end
+$upscope $end
+
+$scope function uvm_revision_string $end
+$upscope $end
+
+$scope function uvm_radix_to_string $end
+$var integer 32 +! radix $end
+$upscope $end
+
+$scope function uvm_instance_scope $end
+$var reg 8 ,! c [7:0] $end
+$var integer 32 -! pos $end
+$upscope $end
+
+$scope function uvm_oneway_hash $end
+$var integer 32 .! uvm_oneway_hash $end
+$var integer 32 /! seed $end
+$var reg 1 0! msb $end
+$var reg 8 1! current_byte [7:0] $end
+$var reg 32 2! crc1 [31:0] $end
+$upscope $end
+
+$scope function uvm_create_random_seed $end
+$var integer 32 3! uvm_create_random_seed $end
+$upscope $end
+
+$scope function uvm_object_value_str $end
+$upscope $end
+
+$scope function uvm_leaf_scope $end
+$var reg 8 4! scope_separator [7:0] $end
+$var reg 8 5! bracket_match [7:0] $end
+$var integer 32 6! pos $end
+$var integer 32 7! bmatches $end
+$upscope $end
+
+$scope function uvm_vector_to_string $end
+$var reg 4096 8! value [4095:0] $end
+$var integer 32 9! size $end
+$var integer 32 :! radix $end
+$upscope $end
+
+$scope function uvm_get_array_index_int $end
+$var integer 32 ;! uvm_get_array_index_int $end
+$var reg 1 <! is_wildcard $end
+$var integer 32 =! i $end
+$upscope $end
+
+$scope function uvm_get_array_index_string $end
+$var reg 1 >! is_wildcard $end
+$var integer 32 ?! i $end
+$upscope $end
+
+$scope function uvm_is_array $end
+$var reg 1 @! uvm_is_array $end
+$upscope $end
+
+$scope function uvm_has_wildcard $end
+$upscope $end
+
+$scope task run_test $end
+$upscope $end
+
+$scope function global_stop_request $end
+$upscope $end
+
+$scope function set_global_timeout $end
+$var time 64 A! timeout $end
+$var reg 1 B! overridable $end
+$upscope $end
+
+$scope function set_global_stop_timeout $end
+$var time 64 C! timeout $end
+$upscope $end
+
+$scope function uvm_report_enabled $end
+$var reg 1 D! uvm_report_enabled $end
+$var integer 32 E! verbosity $end
+$var reg 2 F! severity [1:0] $end
+$upscope $end
+
+$scope function uvm_report $end
+$var reg 2 G! severity [1:0] $end
+$var integer 32 H! verbosity $end
+$var integer 32 I! line $end
+$upscope $end
+
+$scope function uvm_report_info $end
+$var integer 32 J! verbosity $end
+$var integer 32 K! line $end
+$upscope $end
+
+$scope function uvm_report_warning $end
+$var integer 32 L! verbosity $end
+$var integer 32 M! line $end
+$upscope $end
+
+$scope function uvm_report_error $end
+$var integer 32 N! verbosity $end
+$var integer 32 O! line $end
+$upscope $end
+
+$scope function uvm_report_fatal $end
+$var integer 32 P! verbosity $end
+$var integer 32 Q! line $end
+$upscope $end
+
+$scope function uvm_string_to_severity $end
+$var reg 1 R! uvm_string_to_severity $end
+$var reg 2 S! sev [1:0] $end
+$upscope $end
+
+$scope function uvm_string_to_action $end
+$upscope $end
+
+$scope function set_config_int $end
+$var reg 4096 T! value [4095:0] $end
+$upscope $end
+
+$scope function set_config_object $end
+$var reg 1 U! clone $end
+$upscope $end
+
+$scope function set_config_string $end
+$upscope $end
+
+$scope function uvm_is_match $end
+$var reg 1 V! uvm_is_match $end
+$upscope $end
+
+$scope function uvm_string_to_bits $end
+$var reg 115200 W! uvm_string_to_bits [115199:0] $end
+$upscope $end
+
+$scope function uvm_bits_to_string $end
+$var reg 115200 X! str [115199:0] $end
+$upscope $end
+
+$scope task uvm_wait_for_nba_region $end
+$var integer 32 Y! nba $end
+$var integer 32 Z! next_nba $end
+$upscope $end
+
+$scope function uvm_split_string $end
+$upscope $end
+
+$scope function uvm_hdl_concat2string $end
+$upscope $end
+$upscope $end
+
+$scope begin pkg $end
+$upscope $end
+
+$scope begin std $end
+$upscope $end
+
+$scope begin questa_uvm_pkg $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+1"
+b0 @
+0A
+0B
+0C
+0D
+0E
+0F
+bx G
+bx H
+bx I
+bx J
+bx K
+bx L
+bx M
+bx N
+xO
+xP
+0>!
+0@!
+0R!
+b0 S!
+bx W!
+bx X!
+bx }
+bx !!
+bx "!
+bx %!
+bx (!
+1x
+10!
+b1110100 1!
+b11010000111001100010111101011 2!
+bx 8!
+0<!
+0B!
+0D!
+b0 F!
+b0 G!
+bx T!
+0U!
+0V!
+b1000 #
+b100 $
+b10000000000 Q
+b1000000000000 R
+b1111000000000000000000000000 S
+b10001 T
+b10101010101 U
+b101010101 V
+b101010101 W
+b0 X
+b1 Y
+b10 Z
+b100 [
+b1000 \
+b10000 ]
+b100000 ^
+b1000000 _
+b10000000 `
+b100000000 a
+b1000000000 b
+b10000000000000 c
+b100000000000000 d
+b1000000000000000 e
+b10000000000000000 f
+b100000000000000000 g
+b100000000000000001 h
+b100000000000000010 i
+b100000000000000011 j
+b100000000000000100 k
+b100000000000000101 l
+b100000000000000110 m
+b100000000000000110 n
+b100000000000000111 o
+b100000000000001000 p
+b100000000000001000 q
+b100110000010001110110110110 r
+b1 s
+b1111000 t
+b1111000 u
+b1110111111 v
+b11100000111111111 w
+b0 +!
+b0 4!
+b0 5!
+b0 6!
+b0 7!
+b0 ?!
+b0 {
+b0 |
+b0 ~
+b0 $!
+b0 &!
+b0 '!
+b1 )!
+b0 *!
+b1101001011000001111100000011110 y
+b101110 ,!
+b111 -!
+b1111101100110111101110000000011 .!
+b1101001011000001111100000011110 /!
+b11100111011010011110110010010000 3!
+b0 9!
+b0 :!
+b0 ;!
+b0 =!
+b111110100 E!
+b0 H!
+b0 I!
+b11001000 J!
+b11011001 K!
+b0 L!
+b0 M!
+b0 N!
+b0 O!
+b0 P!
+b0 Q!
+b100011 Y!
+b100011 Z!
+b11111111111111111111111111111111 z
+bx #!
+bx A!
+bx C!
+05
+16
+x?
+x>
+x,
+x+
+x*
+x)
+x(
+x'
+x&
+x%
+x4
+x3
+x2
+x1
+x0
+x/
+x.
+x-
+x9
+x=
+x<
+x;
+x:
+x7
+x8
+$end
+#5
+1!
+15
+b0 I
+b0 J
+b0 K
+b0 N
+0O
+0P
+08
+09
+0?
+0>
+0=
+0<
+0;
+0:
+04
+03
+02
+01
+00
+0/
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+07
+#10
+0!
+05
+#15
+1!
+15
+#20
+0!
+05
+#25
+1!
+15
+#30
+0!
+05
+#35
+1!
+15
+0"
+06
+b100100 Z!
+b100100 Y!
+b100101 Z!
+b1111101100110111101110000000100 3!
+b100101 Y!
+18
+1?
+1>
+13
+12
+11
+10
+1+
+1(
+1'
+17
+#40
+0!
+05
+#45
+1!
+15
+b110010 I
+b11110 J
+1O
+1P
+b100110 Z!
+b1111101100110111101110000000110 3!
+b100110 Y!
+03
+02
+01
+00
+0+
+0(
+0'
+#50
+0!
+05
+#55
+1!
+15
+b1010000 @
+b0 I
+b0 J
+b100111 Z!
+b1111101100110111101110000001001 3!
+b100111 Y!
+14
+13
+12
+11
+10
+1/
+1.
+1-
+1,
+1+
+1*
+1)
+1(
+1'
+1&
+1%
+#60
+0!
+05
+#65
+1!
+15
+b0 @
+b11111111 I
+b11111111 J
+b101000 Z!
+b1111101100110111101110000001101 3!
+b101000 Y!
+1=
+04
+0/
+0.
+0-
+0,
+0*
+0)
+0&
+0%
+#70
+0!
+05
+#75
+1!
+15
+b111111110 @
+1A
+b110010 I
+b11110 J
+b1 K
+b101001 Z!
+b1111101100110111101110000010010 3!
+b101001 Y!
+03
+01
+1)
+0(
+0'
+#80
+0!
+05
+#85
+1!
+15
+b0 @
+0A
+b10100 @
+b1010 I
+b10100 J
+b101010 Z!
+b1111101100110111101110000011000 3!
+b101010 Y!
+00
+1/
+1.
+0+
+1*
+0)
+1'
+1&
+#90
+0!
+05
+#95
+1!
+15
+b0 @
+1B
+b1111111111110110 @
+b1100100 I
+b1100100 J
+b101011 Z!
+b1111101100110111101110000011111 3!
+b101011 Y!
+0=
+1<
+02
+11
+0/
+1-
+#100
+0!
+05
+#105
+1!
+15
+b0 @
+0B
+b11001000 J
+b10 K
+b101100 Z!
+b1111101100110111101110000100111 3!
+b101100 Y!
+19
+#110
+0!
+05
+#115
+1!
+15
+b100101101 @
+1A
+b101101 Z!
+b1111101100110111101110000110000 3!
+b101101 Y!
+1=
+13
+12
+10
+0.
+0-
+1+
+0*
+1(
+0&
+09
+#120
+0!
+05
+#125
+1!
+15
+b0 @
+0A
+b100101100 @
+1A
+b110010 I
+b11110 J
+b11 K
+b101110 Z!
+b1111101100110111101110000111010 3!
+b101110 Y!
+19
+#130
+0!
+05
+#135
+1!
+15
+b0 @
+0A
+b10011 @
+b101111 Z!
+b1111101100110111101110001000101 3!
+b101111 Y!
+0=
+0<
+1;
+03
+02
+01
+00
+0+
+1*
+0(
+1&
+09
+#140
+0!
+05
+#145
+1!
+15
+b0 @
+b10100 @
+b1100100 I
+b0 J
+b100 K
+b110000 Z!
+b1111101100110111101110001010001 3!
+b110000 Y!
+1,
+1+
+1)
+1(
+1%
+#150
+0!
+05
+#155
+1!
+15
+b0 @
+b1100100 @
+b11111111 I
+b110001 Z!
+b1111101100110111101110001011110 3!
+b110001 Y!
+1=
+0,
+0+
+0)
+0(
+0%
+#160
+0!
+05
+#165
+1!
+15
+b0 @
+b11111111 @
+b1100100 I
+b101 K
+b110010 Z!
+b1111101100110111101110001101100 3!
+b110010 Y!
+0*
+0'
+0&
+#170
+0!
+05
+#175
+1!
+15
+b0 @
+b1100011 @
+b0 I
+b110011 Z!
+b1111101100110111101110001111011 3!
+b110011 Y!
+0=
+1<
+12
+1/
+1.
+#180
+0!
+05
+#185
+1!
+15
+b0 @
+b1111111111111111 @
+b1100100 J
+b110 K
+b110100 Z!
+b1111101100110111101110010001011 3!
+b110100 Y!
+14
+13
+11
+10
+1-
+#190
+0!
+05
+#195
+1!
+15
+b0 @
+b1100011 @
+b11111111 J
+b110101 Z!
+b1111101100110111101110010011100 3!
+b110101 Y!
+1=
+04
+03
+01
+00
+0-
+#200
+0!
+05
+#205
+1!
+15
+b0 @
+b11111110 @
+b1100100 J
+b111 K
+b110110 Z!
+b1111101100110111101110010101110 3!
+b110110 Y!
+02
+0/
+0.
+#210
+0!
+05
+#215
+1!
+15
+b0 @
+b1100101 @
+b0 J
+b110111 Z!
+b1111101100110111101110011000001 3!
+b110111 Y!
+0=
+0<
+0;
+1:
+13
+11
+1+
+1)
+#220
+0!
+05
+#225
+1!
+15
+b0 @
+b1 @
+b1010 I
+b1010 J
+b1000 K
+b111000 Z!
+b1111101100110111101110011010101 3!
+b111000 Y!
+0+
+1*
+0)
+1(
+#230
+0!
+05
+#235
+1!
+15
+b0 @
+1D
+zC
+zE
+b10100 I
+b111001 Z!
+b1111101100110111101110011101010 3!
+b111001 Y!
+03
+12
+01
+10
+1+
+0*
+1)
+0(
+#240
+0!
+05
+#245
+1!
+15
+0C
+0D
+0E
+zD
+1C
+zE
+b1010 I
+b10100 J
+b111010 Z!
+b1111101100110111101110100000000 3!
+b111010 Y!
+1=
+14
+13
+02
+00
+1,
+0+
+1*
+0)
+#250
+0!
+05
+#255
+1!
+15
+0C
+0D
+0E
+zD
+zC
+1E
+b101 I
+b11 J
+b1001 K
+b111011 Z!
+b1111101100110111101110100010111 3!
+b111011 Y!
+12
+11
+10
+1/
+1.
+1-
+1+
+1)
+1(
+1'
+1&
+1%
+#260
+0!
+05
+#265
+1!
+15
+0C
+0D
+0E
+b11111111 I
+b11111111 J
+b110 L
+b100 M
+bx @
+b111100 Z!
+b1111101100110111101110100101111 3!
+b111100 Y!
+0=
+1<
+04
+02
+01
+0.
+0-
+0,
+0+
+0)
+0(
+0%
+#270
+0!
+05
+#275
+1!
+15
+b0 @
+b1100100 I
+b110010 J
+b1010 K
+b0 L
+b0 M
+b11000 @
+b111101 Z!
+b1111101100110111101110101001000 3!
+b111101 Y!
+03
+12
+0/
+1,
+0'
+0&
+#280
+0!
+05
+#285
+1!
+15
+b0 @
+b101 I
+b10100 J
+b11001000 L
+b110010 M
+b111110 Z!
+b1111101100110111101110101100010 3!
+b111110 Y!
+0<
+0:
+13
+02
+11
+1.
+1'
+1%
+08
+#290
+0!
+05
+#295
+1!
+15
+b101000 @
+b10100101 I
+b1011010 J
+b0 K
+b111111 Z!
+b1111101100110111101110101111101 3!
+b111111 Y!
+1=
+#300
+0!
+05
+#305
+1!
+15
+b0 @
+b1 K
+b1000000 Z!
+b1111101100110111101110110011001 3!
+b1000000 Y!
+0=
+1<
+#310
+0!
+05
+#315
+1!
+15
+b11111111 @
+b10 K
+b1000001 Z!
+b1111101100110111101110110110110 3!
+b1000001 Y!
+1=
+#320
+0!
+05
+#325
+1!
+15
+b0 @
+b1 @
+b11 K
+b1000010 Z!
+b1111101100110111101110111010100 3!
+b1000010 Y!
+0=
+0<
+1;
+#330
+0!
+05
+#335
+1!
+15
+b0 @
+b100 K
+b1000011 Z!
+b1111101100110111101110111110011 3!
+b1000011 Y!
+1=
+#340
+0!
+05
+#345
+1!
+15
+b11111111 @
+b101 K
+b1000100 Z!
+b1111101100110111101111000010011 3!
+b1000100 Y!
+0=
+1<
+03
+01
+00
+0.
+#350
+0!
+05
+#355
+1!
+15
+b0 @
+b0 J
+b110 K
+b1000101 Z!
+b1111101100110111101111000110100 3!
+b1000101 Y!
+1=
+14
+12
+1/
+1-
+0,
+0*
+0'
+0%
+#360
+0!
+05
+#365
+1!
+15
+b1011010 @
+b0 I
+b10100101 J
+b111 K
+b1000110 Z!
+b1111101100110111101111001010110 3!
+b1000110 Y!
+0=
+0<
+0;
+1:
+04
+02
+0/
+0-
+1,
+1*
+1'
+1%
+#370
+0!
+05
+#375
+1!
+15
+b0 @
+b1011010 @
+b10100101 I
+b0 J
+b1000 K
+b1000111 Z!
+b1111101100110111101111001111001 3!
+b1000111 Y!
+1=
+#380
+0!
+05
+#385
+1!
+15
+b0 @
+b10100101 @
+b1001 K
+b1001000 Z!
+b1111101100110111101111010011101 3!
+b1001000 Y!
+0=
+1<
+14
+12
+1/
+1-
+0,
+0*
+0'
+0%
+#390
+0!
+05
+#395
+1!
+15
+b0 @
+b1001010 @
+b0 I
+b10100101 J
+b1010 K
+b1001001 Z!
+b1111101100110111101111011000010 3!
+b1001001 Y!
+1=
+#400
+0!
+05
+#405
+1!
+15
+b0 @
+b1001010 @
+b1011 K
+b1001010 Z!
+b1111101100110111101111011101000 3!
+b1001010 Y!
+0=
+0<
+1;
+02
+0/
+0-
+1,
+1*
+1'
+1%
+#410
+0!
+05
+#415
+1!
+15
+b0 @
+b1001010 @
+b10100101 I
+b1 J
+b1100 K
+b1001011 Z!
+b1111101100110111101111100001111 3!
+b1001011 Y!
+13
+#420
+0!
+05
+#425
+1!
+15
+b0 @
+b1001011 G
+b1001011 H
+b1001011 @
+b11 J
+b1001100 Z!
+b1111101100110111101111100110111 3!
+b1001100 Y!
+12
+#430
+0!
+05
+#435
+1!
+15
+b0 @
+b101101 H
+b101101 @
+b111 J
+b1001101 Z!
+b1111101100110111101111101100000 3!
+b1001101 Y!
+1=
+03
+02
+#440
+0!
+05
+#445
+1!
+15
+b0 @
+b11010010 @
+b1 J
+b1101 K
+b1001110 Z!
+b1111101100110111101111110001010 3!
+b1001110 Y!
+13
+#450
+0!
+05
+#455
+1!
+15
+b0 @
+b11010010 G
+b11010010 H
+b11010010 @
+b11 J
+b1001111 Z!
+b1111101100110111101111110110101 3!
+b1001111 Y!
+0=
+10
+1+
+1)
+1(
+1&
+#460
+0!
+05
+#465
+1!
+15
+b0 @
+b10110100 H
+b10110100 @
+b11111111 I
+b10011 J
+b1100 K
+b1010000 Z!
+b1010000 Y!
+1=
+#470
+0!
+05
+#475
+1!
+15
+b0 @
+b11111111 G
+b11111111 H
+b11111111 @
+1F
+b1101 K
+#480
+0!
+05
+#485
+1!
+15
+b0 @
+0F
+b11111111 @
+#490
+0!
+05
+#495
+1!
+15
+b0 @
+b11111111 @
+#500
+0!
+05
+#505
+1!
+15
+b0 @
+b11111111 @
+#510
+0!
+05
+#515
+1!
+15
+b0 @
+b11111111 @
+b1010001 Z!
+b1010010 Z!
+b1010001 Y!
+b1010010 Y!
+b1010011 Z!
+b1010100 Z!
+b1010011 Y!
+b1010100 Y!
+b11100111011010011110110010100010 3!
+b110000000000000010001110010010 3!
+b11101110100001110001101000001010 3!
+b11001000001101000011001110111100 3!
+b10101100000011101100101110101011 3!
+b1010001110010111001101100011001 3!
+b1100100000011001101011011000100 3!
+b1110000000010011110 3!
+b1011000100110010011001101001110 3!
+b10011011011000001011000100011010 3!
+b10010001100001001100010010011000 3!
+b11001100111000101001101010111101 3!
+b10001101110001101011101001111010 3!
+b11001000001011010011110000100111 3!
+b1000010100101111100101010111001 3!
+b10001001011000011101111110100100 3!
+b110011011011001100011111000101 3!
+b1101111101011101110010010011101 3!
+b10010011000100110101111001111110 3!
+b11110000101110111000111000101 3!
+b10101000100000111111111011100101 3!
+b10101111010011111001000011110111 3!
+b10100010000010011100111101111010 3!
+b111000011000110011100110101111 3!
+b11011100000111001000010000111110 3!
+b11100111011010011110110010110101 3!
+b110000000000000010001110100101 3!
+b11101110100001110001101000011101 3!
+b11001000001101000011001111001111 3!
+b10101100000011101100101110111110 3!
+b1010001110010111001101100101100 3!
+b1100100000011001101011011010111 3!
+b1110000000010110001 3!
+b1011000100110010011001101100001 3!
+b10011011011000001011000100101101 3!
+b10010001100001001100010010101011 3!
+b11001100111000101001101011010000 3!
+b10001101110001101011101010001101 3!
+b11001000001011010011110000111010 3!
+b1000010100101111100101011001100 3!
+b10001001011000011101111110110111 3!
+b110011011011001100011111011000 3!
+b1101111101011101110010010110000 3!
+b10010011000100110101111010010001 3!
+b11110000101110111000111011000 3!
+b10101000100000111111111011111000 3!
+b10101111010011111001000100001010 3!
+b10100010000010011100111110001101 3!
+b111000011000110011100111000010 3!
+b11011100000111001000010001010001 3!
+b11100111011010011110110011001001 3!
+b110000000000000010001110111001 3!
+b11101110100001110001101000110001 3!
+b11001000001101000011001111100011 3!
+b10101100000011101100101111010010 3!
+b1010001110010111001101101000000 3!
+b1100100000011001101011011101011 3!
+b1110000000011000101 3!
+b1011000100110010011001101110101 3!
+b10011011011000001011000101000001 3!
+b10010001100001001100010010111111 3!
+b11001100111000101001101011100100 3!
+b10001101110001101011101010100001 3!
+b11001000001011010011110001001110 3!
+b1000010100101111100101011100000 3!
+b10001001011000011101111111001011 3!
+b110011011011001100011111101100 3!
+b1101111101011101110010011000100 3!
+b10010011000100110101111010100101 3!
+b11110000101110111000111101100 3!
+b10101000100000111111111100001100 3!
+b10101111010011111001000100011110 3!
+b10100010000010011100111110100001 3!
+b111000011000110011100111010110 3!
+b11011100000111001000010001100101 3!
+b11011100000111001000010001111010 3!
+b111000011000110011100111101011 3!
+b10100010000010011100111110110110 3!
+b11110000101110111001000000001 3!
+b11101110100001110001101001000110 3!
+b11100111011010011110110011011110 3!
+b110000000000000010001111001110 3!
+b10101100000011101100101111100111 3!
+b11001000001101000011001111111000 3!
+b10010011000100110101111010111010 3!
+b10011011011000001011000101010110 3!
+b1010001110010111001101101010101 3!
+b1100100000011001101011100000000 3!
+b1110000000011011010 3!
+b1011000100110010011001110001010 3!
+b10010001100001001100010011010100 3!
+b11001100111000101001101011111001 3!
+b1101111101011101110010011011001 3!
+b10001101110001101011101010110110 3!
+b11001000001011010011110001100011 3!
+b1000010100101111100101011110101 3!
+b10001001011000011101111111100000 3!
+b110011011011001100100000000001 3!
+b10101111010011111001000100110011 3!
+b10101000100000111111111100100001 3!
