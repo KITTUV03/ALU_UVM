@@ -1,0 +1,5 @@
+var g_db_data = [
+{dummy:0},
+{name:'cvg',f:1,type:6,id:1247,tb:'54',h:'53',m:'1',hp:'98.14%',cov:['99.21%','G'],g:'100.00%',gp:['99.21%','G'],opts:[[],['merge_instance','auto(true)']],hdlPath:'/pkg/alu_subscriber',parent:'1242'},
+{name:'cvg',f:1,type:6,id:1667,tb:'54',h:'53',m:'1',hp:'98.14%',cov:['99.21%','G'],g:'100.00%',gp:['99.21%','G'],opts:[[],['merge_instance','true']],hdlPath:'work.pkg::alu_subscriber',parent:'1662'}];
+processConsCovergroupsData(g_db_data);

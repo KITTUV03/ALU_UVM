@@ -1,0 +1,18 @@
+var g_data = {
+g1242:[{dummy:0},
+{name:'cvg',f:1,type:1,id:1247,tb:'54',h:'53',m:'1',hp:'98.14%',cov:['99.21%','G'],g:'100.00%',gp:['99.21%','G'],opts:[[],['merge_instance','auto(true)']],parent:'1242'}],
+c1247:{name:'cvg',type:1,pHash:'1242',pPath:'/pkg/alu_subscriber',totals:[22,22,'100.00%','G',32,31,'96.87%','G'],cvp:[{dummy:0},
+{name:'command',f:1,type:4,id:1248,tb:'16',h:'16',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1247'},
+{name:'mode',f:1,type:4,id:1249,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1247'},
+{name:'valid',f:1,type:4,id:1250,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1247'}],crx:[{dummy:0},
+{name:'covers',f:1,type:5,id:1251,tb:'32',h:'31',m:'1',hp:'96.87%',cov:['96.87%','G'],g:'100.00%',gp:['96.87%','G'],hasb:1,parent:'1247',cross:['mode','command']}]},
+g1662:[{dummy:0},
+{name:'cvg',f:1,type:1,id:1667,tb:'54',h:'53',m:'1',hp:'98.14%',cov:['99.21%','G'],g:'100.00%',gp:['99.21%','G'],opts:[[],['merge_instance','true']],parent:'1662'}],
+c1667:{name:'cvg',type:1,pHash:'1662',pPath:'work.pkg::alu_subscriber',totals:[22,22,'100.00%','G',32,31,'96.87%','G'],cvp:[{dummy:0},
+{name:'command',f:1,type:4,id:1668,tb:'16',h:'16',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1667'},
+{name:'mode',f:1,type:4,id:1669,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1667'},
+{name:'valid',f:1,type:4,id:1670,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,parent:'1667'}],crx:[{dummy:0},
+{name:'covers',f:1,type:5,id:1671,tb:'32',h:'31',m:'1',hp:'96.87%',cov:['96.87%','G'],g:'100.00%',gp:['96.87%','G'],hasb:1,parent:'1667',cross:['mode','command']}]},
+dummyEnd:0
+};
+processCovergroupsData(g_data);

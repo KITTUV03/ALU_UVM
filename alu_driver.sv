@@ -51,4 +51,7 @@ task alu_driver::send_to_dut(alu_trans packet);
   dvif.drv_cb.CIN       <= packet.CIN;
   dvif.drv_cb.INP_VALID <= packet.INP_VALID;
   dvif.drv_cb.CE        <= packet.CE;
+  @(dvif.drv_cb);
+
+//   drive_idle();
 endtask

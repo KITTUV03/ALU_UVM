@@ -21,7 +21,7 @@ task base_test::run_phase(uvm_phase phase);
 
   phase.raise_objection(this);
   dir_seq.start(env.agt.sqr);
-  //wt_cyc.start(env.agt.sqr);
+  wt_cyc.start(env.agt.sqr);
 
   phase.drop_objection(this);
   phase.phase_done.set_drain_time(this,50ns);

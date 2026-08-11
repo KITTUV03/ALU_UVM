@@ -66,10 +66,12 @@ task dir_sequence::body;
 
   // CMD 9: MULT_INC 
   send_operation(1, 4'd9, 8'd5,   8'd3,   1'b0);   
+  #10;
   send_operation(1, 4'd9, 8'd255, 8'd255, 1'b0);   
 
   // CMD 10: MULT_SUB 
   send_operation(1, 4'd10, 8'd100, 8'd50, 1'b0);   // (100<<1)-50=150
+  #10;
   send_operation(1, 4'd10, 8'd5,   8'd20, 1'b0);   // (5<<1)-20 underflow
 
   `uvm_info(get_type_name(), "--- Logical Operations (MODE=0) ---", UVM_LOW)
